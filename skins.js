@@ -12,7 +12,7 @@ window.SKINS = {
   default: { name: "Curilla", era: "present" },
   claidie: {
     name: "Claidie", era: "present", aliases: ["alt"],
-    still: "art/claidie-chamber.jpg",
+    still: "art/claidie-chamber-v2.jpg",
     clips: [],
     fx: {
       match: /claidie-chamber/i,
