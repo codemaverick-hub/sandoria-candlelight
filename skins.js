@@ -62,12 +62,13 @@ window.SKINS = {
   .residents { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; min-width: 0; }
   .residents > span { flex: none; }
   .residents .strip { display: flex; gap: 6px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none;
-    overscroll-behavior-x: contain; flex: 1 1 auto; min-width: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent); mask-image: linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent); padding: 0 6px; }
+    overscroll-behavior-x: contain; flex: 1 1 0; min-width: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent); mask-image: linear-gradient(90deg, transparent, #000 10px, #000 calc(100% - 10px), transparent); padding: 0 6px; }
   .residents .strip::-webkit-scrollbar { display: none; }
   .residents .strip button { flex: none; white-space: nowrap; scroll-snap-align: center; }
   .residents .era { font-size: .78em; opacity: .7; margin-left: 4px; }
   .residents .arrow { flex: none; padding-left: 8px; padding-right: 8px; }
-  .residents button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }`;
+  .residents button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  @media (max-width: 760px), (pointer: coarse) { .residents { flex-wrap: wrap; } .residents > span { flex-basis: 100%; } }`;
   document.head.append(css);
   const go = (k) => {
     if (k === key) return;
